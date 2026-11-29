@@ -1,0 +1,56 @@
+{
+  "packs": [
+    {
+      "id": "standard_pack",
+      "title": "Paket Audio Standar Masjid",
+      "description": "Tartil Al-Qur'an, Shalawat Tarhim, dan Adzan standar masjid (termasuk Adzan Subuh).",
+      "sizeLabel": "~30 MB",
+      "tracks": [
+        {
+          "category": "tartil",
+          "slot": "default",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/standard/tartil_default.mp3",
+          "sha256": "7b8924eadc3216cc15e10a4ff74349e5b0173e48fcec97940a851686ae98e474"
+        },
+        {
+          "category": "tarhim",
+          "slot": "default",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/standard/tarhim_default.mp3",
+          "sha256": "f63bd7b8f4f1aa302d558292fc25f27ad176498f8e7474a3b139d3f32be44d12"
+        },
+        {
+          "category": "adzan",
+          "slot": "fajr",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/standard/adzan_subuh.mp3",
+          "sha256": "708d4d1e3d3e0ef01898cd269119dee14c5feb4e4ed30c5f579836acde8a2032"
+        },
+        {
+          "category": "adzan",
+          "slot": "default",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/standard/adzan_default.mp3",
+          "sha256": "55ddb281f3ba5573595ca15f46e56d5726ed8bd144e37272e330d70b3e30e14f"
+        }
+      ]
+    },
+    {
+      "id": "haramain_pack",
+      "title": "Paket Adzan Makkah & Madinah",
+      "description": "Kumandang Adzan khas Masjidil Haram & Masjid Nabawi.",
+      "sizeLabel": "~2 MB",
+      "tracks": [
+        {
+          "category": "adzan",
+          "slot": "fajr",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/haramain/adzan_madinah_subuh.mp3",
+          "sha256": "d9a8e61e22b9ff9351b14da870e6193e920294e8cb06f8fa4429e318ac46f928"
+        },
+        {
+          "category": "adzan",
+          "slot": "default",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/audio/haramain/adzan_makkah.mp3",
+          "sha256": "5fd7cdd38cbccfac4a9c16f78ffea0e3b2f04e63069dc784ea29f594f18fa092"
+        }
+      ]
+    }
+  ]
+}

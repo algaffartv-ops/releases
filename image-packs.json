@@ -1,0 +1,244 @@
+{
+  "packs": [
+    {
+      "id": "standard_image_pack",
+      "title": "Paket Gambar Standar Masjid (Lengkap 1080p)",
+      "description": "Koleksi lengkap latar Islami, poster edukasi masjid, slide Tartil/Tarhim, Do'a Adzan, Khutbah/Ceramah, dan Pelaksanaan Sholat.",
+      "sizeLabel": "~5 MB",
+      "replaceExistingLists": true,
+      "assets": [
+        {
+          "target": "logo",
+          "title": "Logo Default Masjid",
+          "fileName": "logo_masjid.png",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/logo_masjid.png",
+          "sha256": "e70e971461008b0f0c3e0c8724879abfae9528dbf306f35f8ebecabedb0ef9b6",
+          "overwrite": false
+        },
+        {
+          "target": "slide_image",
+          "title": "Adab & Ketertiban di Dalam Masjid",
+          "fileName": "poster_adab_masjid.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/poster_adab_masjid.jpg",
+          "sha256": "c904b99af3a1d27b05732f87cad18616d06ce1ad087533c611d77b9272f85f68",
+          "duration": 15
+        },
+        {
+          "target": "slide_image",
+          "title": "Keutamaan Sholat Berjamaah",
+          "fileName": "poster_sholat_berjamaah.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/poster_sholat_berjamaah.jpg",
+          "sha256": "8998cbf3d46881539a5a977e82b71e9fdc953b61de4ea0f49f5620d4fe71f4b9",
+          "duration": 15
+        },
+        {
+          "target": "tartil_image",
+          "title": "Latar Tartil Al-Qur'an 1",
+          "fileName": "tartil_01.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/tartil_01.jpg",
+          "sha256": "c78b8235403481930de2bb101d0aa2fe6c99cceb61ad403e412c57fb9c971dd3"
+        },
+        {
+          "target": "tartil_image",
+          "title": "Latar Tartil Al-Qur'an 2",
+          "fileName": "tartil_02.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/tartil_02.jpg",
+          "sha256": "18fab6080107a02ea6c85fb8e7b8311c0c36ddb4b638436bc5545b005142854b"
+        },
+        {
+          "target": "tarhim_image",
+          "title": "Latar Shalawat Tarhim 1",
+          "fileName": "tarhim_01.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/tarhim_01.jpg",
+          "sha256": "4d5749eb3b234cc1724f7060043acb5efcf19a498b1d2b51299608425ee9f5d5"
+        },
+        {
+          "target": "tarhim_image",
+          "title": "Latar Shalawat Tarhim 2",
+          "fileName": "tarhim_02.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/tarhim_02.jpg",
+          "sha256": "60b060fb68de69a8f8e985c5f05b40d3e3e6931985efe853196679722dc97577"
+        },
+        {
+          "target": "doa_adzan",
+          "title": "Poster Do'a Setelah Adzan",
+          "fileName": "doa_adzan.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/doa_adzan.jpg",
+          "sha256": "39d7bece200c59fe0b3e03d6aa55efae8cfec0b40ccfe6bae986a7a9785cc056"
+        },
+        {
+          "target": "khutbah_jumat",
+          "title": "Latar Khutbah Jum'at",
+          "fileName": "khutbah_jumat.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/khutbah_jumat.jpg",
+          "sha256": "32a02a9c658f0b62d4a3bdf29fba34e10c974696dd218c647500fb2b6ca996b2"
+        },
+        {
+          "target": "khutbah_idul_fitri",
+          "title": "Latar Khutbah Idul Fitri",
+          "fileName": "khutbah_idul_fitri.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/khutbah_idul_fitri.jpg",
+          "sha256": "32a02a9c658f0b62d4a3bdf29fba34e10c974696dd218c647500fb2b6ca996b2"
+        },
+        {
+          "target": "khutbah_idul_adha",
+          "title": "Latar Khutbah Idul Adha",
+          "fileName": "khutbah_idul_adha.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/khutbah_idul_adha.jpg",
+          "sha256": "32a02a9c658f0b62d4a3bdf29fba34e10c974696dd218c647500fb2b6ca996b2"
+        },
+        {
+          "target": "ceramah_tarawih",
+          "title": "Latar Ceramah Tarawih",
+          "fileName": "ceramah_tarawih.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/ceramah_tarawih.jpg",
+          "sha256": "32a02a9c658f0b62d4a3bdf29fba34e10c974696dd218c647500fb2b6ca996b2"
+        },
+        {
+          "target": "sholat_5_waktu",
+          "title": "Latar Sholat 5 Waktu",
+          "fileName": "sholat_5_waktu.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/sholat_5_waktu.jpg",
+          "sha256": "7c7517bc2cd7c20b79f50a2a0d5bc45c978d72be6ace528aa65fd090b18b6e95"
+        },
+        {
+          "target": "sholat_jumat",
+          "title": "Latar Sholat Jum'at",
+          "fileName": "sholat_jumat.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/sholat_jumat.jpg",
+          "sha256": "7c7517bc2cd7c20b79f50a2a0d5bc45c978d72be6ace528aa65fd090b18b6e95"
+        },
+        {
+          "target": "sholat_idul_fitri",
+          "title": "Latar Sholat Idul Fitri",
+          "fileName": "sholat_idul_fitri.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/sholat_idul_fitri.jpg",
+          "sha256": "7c7517bc2cd7c20b79f50a2a0d5bc45c978d72be6ace528aa65fd090b18b6e95"
+        },
+        {
+          "target": "sholat_idul_adha",
+          "title": "Latar Sholat Idul Adha",
+          "fileName": "sholat_idul_adha.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/sholat_idul_adha.jpg",
+          "sha256": "7c7517bc2cd7c20b79f50a2a0d5bc45c978d72be6ace528aa65fd090b18b6e95"
+        },
+        {
+          "target": "sholat_tarawih_witir",
+          "title": "Latar Sholat Tarawih & Witir",
+          "fileName": "sholat_tarawih_witir.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/standard/sholat_tarawih_witir.jpg",
+          "sha256": "7c7517bc2cd7c20b79f50a2a0d5bc45c978d72be6ace528aa65fd090b18b6e95"
+        }
+      ]
+    },
+    {
+      "id": "haramain_image_pack",
+      "title": "Paket Gambar Haramain (Makkah & Madinah 1080p)",
+      "description": "Koleksi foto fotografi eksklusif Masjidil Haram & Masjid Nabawi untuk seluruh layar ibadah dan slideshow.",
+      "sizeLabel": "~2 MB",
+      "replaceExistingLists": true,
+      "assets": [
+        {
+          "target": "slide_image",
+          "title": "Masjidil Haram — Makkah Al-Mukarramah",
+          "fileName": "haramain_makkah_slide.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_makkah_slide.jpg",
+          "sha256": "d25cfd9d65942b4b6339091915de74fe63646a29c429374a1b1265f25d4a370d",
+          "duration": 15
+        },
+        {
+          "target": "slide_image",
+          "title": "Masjid Nabawi — Madinah Al-Munawwarah",
+          "fileName": "haramain_madinah_slide.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_madinah_slide.jpg",
+          "sha256": "78eb03f64a1718fed4f3fe9d82bbaff98ac7224b4d83ded4c312471680af5636",
+          "duration": 15
+        },
+        {
+          "target": "tartil_image",
+          "title": "Tartil Haramain 1",
+          "fileName": "haramain_tartil_01.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_tartil_01.jpg",
+          "sha256": "0a115aa5a45d4ab662958638ed6c84c9287fc6d271bbb4f13b80306e97208c53"
+        },
+        {
+          "target": "tarhim_image",
+          "title": "Tarhim Haramain 1",
+          "fileName": "haramain_tarhim_01.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_tarhim_01.jpg",
+          "sha256": "1f13765b473f4cad209a3d12bec123000c7fe75418b3484762a282b5cf67425a"
+        },
+        {
+          "target": "doa_adzan",
+          "title": "Do'a Setelah Adzan Haramain",
+          "fileName": "haramain_doa_adzan.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_doa_adzan.jpg",
+          "sha256": "39d7bece200c59fe0b3e03d6aa55efae8cfec0b40ccfe6bae986a7a9785cc056"
+        },
+        {
+          "target": "khutbah_jumat",
+          "title": "Khutbah Jum'at Haramain",
+          "fileName": "haramain_khutbah_jumat.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_khutbah_jumat.jpg",
+          "sha256": "483fa024ba051992fe0d0ec0ff763fbfc60a5e5d8805d347185b49fc7b69ed9f"
+        },
+        {
+          "target": "khutbah_idul_fitri",
+          "title": "Khutbah Idul Fitri Haramain",
+          "fileName": "haramain_khutbah_idul_fitri.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_khutbah_idul_fitri.jpg",
+          "sha256": "159b36d9e154e288b361623f28f38c382e4a3b96ae07855a5dfe75c8f314afa3"
+        },
+        {
+          "target": "khutbah_idul_adha",
+          "title": "Khutbah Idul Adha Haramain",
+          "fileName": "haramain_khutbah_idul_adha.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_khutbah_idul_adha.jpg",
+          "sha256": "7cabb9192231ebc3bb0182e6961536259471f1822b51bac63b2ad4b5dbaa5e32"
+        },
+        {
+          "target": "ceramah_tarawih",
+          "title": "Ceramah Tarawih Haramain",
+          "fileName": "haramain_ceramah_tarawih.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_ceramah_tarawih.jpg",
+          "sha256": "3fd384da5a0e39e146c52d58c7393462495727551f58e1d047eff305081bafee"
+        },
+        {
+          "target": "sholat_5_waktu",
+          "title": "Sholat 5 Waktu Haramain",
+          "fileName": "haramain_sholat_5_waktu.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_sholat_5_waktu.jpg",
+          "sha256": "491429de2a1182a22c2162564e635cc3276c51cb3bbd36a012933c1d456ba46d"
+        },
+        {
+          "target": "sholat_jumat",
+          "title": "Sholat Jum'at Haramain",
+          "fileName": "haramain_sholat_jumat.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_sholat_jumat.jpg",
+          "sha256": "36a6a7e4fa80653649338f6be9ad0927f70318a91cab35a0b287279737fe8920"
+        },
+        {
+          "target": "sholat_idul_fitri",
+          "title": "Sholat Idul Fitri Haramain",
+          "fileName": "haramain_sholat_idul_fitri.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_sholat_idul_fitri.jpg",
+          "sha256": "f0a1e2eac075abe91ec7789d7879957550be6d9cf960df9f535b85d9634f1373"
+        },
+        {
+          "target": "sholat_idul_adha",
+          "title": "Sholat Idul Adha Haramain",
+          "fileName": "haramain_sholat_idul_adha.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_sholat_idul_adha.jpg",
+          "sha256": "18ef37994f24f8bd0e28590554e9cf1bdd466d70369b31dc76c3869154cb2663"
+        },
+        {
+          "target": "sholat_tarawih_witir",
+          "title": "Sholat Tarawih & Witir Haramain",
+          "fileName": "haramain_sholat_tarawih_witir.jpg",
+          "url": "https://raw.githubusercontent.com/algaffartv-ops/releases/main/images/haramain/haramain_sholat_tarawih_witir.jpg",
+          "sha256": "d00d464424d72ce5fbe5dad3c9034d91e8ecd5b67ac3a64f1df2a9d5548ad7c0"
+        }
+      ]
+    }
+  ]
+}
