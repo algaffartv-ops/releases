@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2.2-stb",
-  "changelog": "Perbaikan tombol test/toggle manual saklar relay agar tetap menyala sampai dimatikan kembali.",
-  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v2.2.2-stb/alGaffar-tv-jws.apk",
-  "sha256": "5523b52ee1c569173a45a9ff2f1521d5b47b286f04e27c81d17c65e3d2d7e38b",
+  "versionCode": 6,
+  "versionName": "2.2.3-stb",
+  "changelog": "Perbaikan 1-klik audio untuk default.",
+  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v2.2.3-stb/alGaffar-tv-jws.apk",
+  "sha256": "ee401e501e510eb896c881d093873328c48c7479c49508c0349e60339d1fb55b",
   "minAndroidSdk": 26
 }
