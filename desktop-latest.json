@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": "Rilis awal JWS Al-Gaffar Desktop v1.0.0 (OTA Updater aktif).",
   "pub_date": "2026-11-30T10:30:00Z",
   "platforms": {
@@ -8,8 +8,8 @@
       "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.0/JWS.Al-Gaffar_1.0.0_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.0/JWS.Al-Gaffar_1.0.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjFKNVB1dTMzR3hiM0dhNEVXQmRWK1hsaU53QncrZU15cXhuVDdlZWZKZFFHTDIxV1RpS2ZKRGJVUVlvZ1ZGTzRSMTZDKy8zR2xzMXRQeExaanFlQ2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM1MDYyCWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4xCi9vc1N0R005aFB1YitQV0RJMC82SmZNTmg2cmZMU21PSnVlSkY5QmxqaTIzcFdpL1ljUFA5TFkxbGgyTXkvbkdsa2h2ajRPZWVrM3l4aVp3WmV2aEFnPT0K",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.1/JWS.Al-Gaffar_1.0.1_amd64.AppImage"
     },
     "darwin-aarch64": {
       "signature": "",
