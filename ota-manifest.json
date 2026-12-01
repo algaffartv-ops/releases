@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2.7-stb",
+  "versionCode": 8,
+  "versionName": "2.2.8-stb",
   "changelog": "- Pola pengaturan Slideshow, Penyatuan menu Standby <-> Fullscreen Menghapus State Info Qurban",
-  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v2.2.7-stb/alGaffar-tv-jws.apk",
-  "sha256": "de38a39c8dd6c72fc2c27cdefe60488a76ff0a85b55972d9fa15d6327d6c157a",
+  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v2.2.8-stb/alGaffar-tv-jws.apk",
+  "sha256": "ac26dd7778d55537cde868dd67e08e11496c30cb6b78713cbfd8bafc15aafc7c",
   "minAndroidSdk": 26
 }
