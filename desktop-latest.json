@@ -3,13 +3,9 @@
   "notes": "Update JWS Al-Gaffar Desktop v1.0.1 (OTA Updater aktif).",
   "pub_date": "2026-12-01T22:45:22Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjRETUVhZ1drRmxMVkhVYmdmc1RXMnU5d0IvdVhUajkyWGszcmRIc1RGRVFMai9wMWs5WGhOMHRvdSs4QWFIbWZKNERsaDgwYjc1WEtUVVpDcEJJTmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg5MDg3CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKMGw0dTNtTDQ2VElnM3lZdkxwaWxzbXNrR2YzZWJmNExJVWJ3OXcveXNHVlFDWU9CdU8xamZRbDNqTmM2cThlRElxYVg4Y0xtOG9UWGhvUzlvUW5BQUE9PQo=",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.1/JWS.Al-Gaffar_1.0.1_x64-setup.exe"
-    },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjFKNVB1dTMzR3hiM0dhNEVXQmRWK1hsaU53QncrZU15cXhuVDdlZWZKZFFHTDIxV1RpS2ZKRGJVUVlvZ1ZGTzRSMTZDKy8zR2xzMXRQeExaanFlQ2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM1MDYyCWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4xCi9vc1N0R005aFB1YitQV0RJMC82SmZNTmg2cmZMU21PSnVlSkY5QmxqaTIzcFdpL1ljUFA5TFkxbGgyTXkvbkdsa2h2ajRPZWVrM3l4aVp3WmV2aEFnPT0K",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.1/JWS.Al-Gaffar_1.0.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnlmei9jTWIwUFZQbzZEZXgzV2gzUFhqbmUwZytHdzdrcXA5cG92TWFZcjFDZWpGa1VMc08yZzgyWnI5ZnRUaFRnRys0R24rcGRtdXlhL1Z1cFU4SHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMDU2CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4yCitqNzBIbVY5allYL1paV1hIYWphMEZoV2MxT3FrbjdTTVp0WWx3VHdIWmpkL3RRbllxYUJDY281MUJYTWJ3RENtVTNub3RzbDh4cmhFT09ua2txREJRPT0K",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.2/JWS.Al-Gaffar_1.0.2_amd64.AppImage"
     }
   }
 }
