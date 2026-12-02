@@ -1,8 +1,16 @@
 {
   "version": "1.0.2",
-  "notes": "Update JWS Al-Gaffar Desktop v1.0.2 (OTA Updater aktif).",
+  "notes": "Component Atomic, Pengaturan Slideshow & Konten HUD, Sinkronisasi Debug UI",
   "pub_date": "2026-12-03T06:36:22Z",
   "platforms": {
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjB6MUtwLzNBWFY3VmwvTWhuNHBwcjBWUEJhZnRId0s1MWhrVlpoa2VncHJkZEdSdlE2NmZrMElCeFo4RXZkNDdUOTZjZlNJZlhUR2hSOWFvWUZTNGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMDU2CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMl9hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuMgpKby9BOTVGajk3RW9jdlcza0FyOHFWWU5zUnBuRFIwV3ZLLzhxSFNyQ3NBd2VDWjdpcGlBZ1l3Nk92RlFFR2lCV1pLbkdPZGpEQ0JEOTRRdjJvMlpDUT09Cg==",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.2/JWS.Al-Gaffar_1.0.2_amd64.deb"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnlmei9jTWIwUFZQbzZEZXgzV2gzUFhqbmUwZytHdzdrcXA5cG92TWFZcjFDZWpGa1VMc08yZzgyWnI5ZnRUaFRnRys0R24rcGRtdXlhL1Z1cFU4SHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMDU2CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4yCitqNzBIbVY5allYL1paV1hIYWphMEZoV2MxT3FrbjdTTVp0WWx3VHdIWmpkL3RRbllxYUJDY281MUJYTWJ3RENtVTNub3RzbDh4cmhFT09ua2txREJRPT0K",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.2/JWS.Al-Gaffar_1.0.2_amd64.AppImage"
+    },
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnlmei9jTWIwUFZQbzZEZXgzV2gzUFhqbmUwZytHdzdrcXA5cG92TWFZcjFDZWpGa1VMc08yZzgyWnI5ZnRUaFRnRys0R24rcGRtdXlhL1Z1cFU4SHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMDU2CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4yCitqNzBIbVY5allYL1paV1hIYWphMEZoV2MxT3FrbjdTTVp0WWx3VHdIWmpkL3RRbllxYUJDY281MUJYTWJ3RENtVTNub3RzbDh4cmhFT09ua2txREJRPT0K",
       "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.2/JWS.Al-Gaffar_1.0.2_amd64.AppImage"
