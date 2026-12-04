@@ -1,8 +1,12 @@
 {
-  "version": "1.0.3",
-  "notes": "Component atomic, Slideshow settings, list overlay, adzan backround,copyright @roesch-alGaffar",
-  "pub_date": "2026-12-03T21:52:55Z",
+  "version": "1.0.4",
+  "notes": "Perubahan di Tampilan Sholat(5 Waktu, Tarwih & Witir, Idul Fitri, Idul Adha) & Khutbah (Jumat, Ceramah Ramadhan, Idul Fitri & Idul Adha), Gaya Jam",
+  "pub_date": "2026-12-04T17:24:55Z",
   "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjhWMkhuemFadkw1RHBuWGhlSTFmbytuY09HL2tudjFiQzJCUjRTYmpndUdoRkR3ZDk0MU9kYndzaVp4Smp5TW9BcVQrUGNjWTcvcnVaeHIxbk5JbVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc1ODM4CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKdVlHZXc1REdpcjFRd0tScmRGL09uSUZPSG1LSVpnSkNOOHRaZ1YxdEdLNW8yUytuWmZxaXhKZm1qUXplclJHM2wrSXY0Z1ExR25BbUNMa3JBZUtiQUE9PQo=",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.4/JWS.Al-Gaffar_1.0.4_x64-setup.exe"
+    },
     "linux-x86_64-deb": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnludDV0WEtTN1c1QjlRM1pWTXdpOWxSMTZjZ1puNjZsYWpKZ3pucnlDdkwvWDl1OUtHMER5S3dTSWlNc0lTckNNTHFMVW5RM3FFQmFoKzFSYm1mVHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA1MTM3CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuM19hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuMwo5ODFuclBkaUNMQVNoeCtZbWN4ZmxEN1V1dW5Cd2ZkM2xaOEh0bHJiYnBHU2o5bC9rbm1xOXhVdTRnOVBBRVpUVCtwL09aRjZZWGpzQjZYQ0NVcFdEUT09Cg==",
       "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.3/JWS.Al-Gaffar_1.0.3_amd64.deb"
