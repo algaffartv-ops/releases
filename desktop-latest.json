@@ -1,23 +1,23 @@
 {
-  "version": "1.0.5",
-  "notes": "Perubahan - Text versi di splashscreen, pengaturan tampilan goup slideshow multi checklist",
-  "pub_date": "2026-12-06T10:54:55Z",
+  "version": "1.1.1",
+  "notes": "Perubahan di menu remote",
+  "pub_date": "2026-12-08T15:14:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNngzblA3QUpFbjRjRTI3bUpWOXErQURzMW44R3RJcEtxdURjUll1QkxtRTEyY3c1b240bmxNVDFxWUNxQ2hvZHJpRktYUCs4RDVLWFRycm1DK1dudEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDkyCWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKOWtUdVhZSEg4bU1JVTkycitVTFd5MGc1SEozM3BUY3MvTFhMV1BUbXpST0hodVhHQU9ya0c0NmJtZVhORUdTSFNNQkRvM2NvaHBvb0dLNWJJVFNzQmc9PQo=",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.4/JWS.Al-Gaffar_1.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnk0Z3I1bDViRVNualVGUFZtOG1zNnhnN2NBR1ROMjY1UTlIekRpM1dhaE02MmNtN3hEcjNESWI2ZnVyL21hY2ZFUUVBY1U5TXBHYXZrWWZPcjhCUWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0MDE1CWZpbGU6SldTIEFsLUdhZmZhcl8xLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEKMTdydHlVNEp6L29mR2VhSngrSWxQMHdTSVFrU25RdHkwc2Q1VkF4bXNucmpQOWV4R0o3cWQ1OVVxaE9LcUtpa1YyUlBNNHdraTRBNFlvUksxMkhjQ3c9PQo=",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-desktop/JWS.Al-Gaffar_1.1.1_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjdqWGdLZmE5a0l5d1E2cDgya1AwT3c4ZXNlSS9qSXpVaTZwNWczUGxxUlhtWXJDNWJUeHhXbjEzM2Qzd2dJSjIrUGdYR0VianFMWXlocXB2NlFldGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQxMTM5CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuNV9hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuNQp5c0lBYWxEVGg2KytUb2U3UlorMFRtQmdoTC9jdGdBbUxUMFVkTGhIb0N3YWlnQTBZenp0VDBYbmJXbFMzWWJIbTB5UTdiZ0pkbVRvSGh2MGdFdElDZz09Cg==",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.5/JWS.Al-Gaffar_1.0.5_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNno2aHFOdmxKbWhDcDlseFNldHdrS004akNpUkExcGRtSUdGTWZpQXdBbkR6YVJha2syVWNhL0RhRkZ4VzA2bkZGSWYvUUhwOFpVTm5hSlJ2TWRQaHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2MTI5CWZpbGU6SldTIEFsLUdhZmZhcl8xLjEuMV9hbWQ2NC5kZWIJdmVyc2lvbjoxLjEuMQphYlZoTDc2VDJkWkVwN3lUNWpSUVNDaUtlc0duLzBtRWJ1c3AwNW84aE1hZGxhM0NEbmJ1NnBZclptUHRKWHh2RElnNU1MVWJaZkpRUk1CNldMc0hCZz09Cg==",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-desktop/JWS.Al-Gaffar_1.1.1_amd64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnlxbmF3bFltMjV6a0t3L3Y0WlhTcmZOKzdseE5ob09HaWZucEZITXZKaWxKcnhzVGoxSlFSUmdxQ1BPNitONXRXV3NlMGJwNHJNTytGbUZQN1FzTEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQxMTM5CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC41CkkrNTRtTlk1bU1oam5ja3hRNm51TUQ5YXBFUlNlbituL2RyZ1Q0NEplcy9EQW9kQnY4ZTVoUy9KT0pzb2F1aDN3b29DU2djaWdHZXNlTkJnajltMENBPT0K",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.5/JWS.Al-Gaffar_1.0.5_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjJTNzJOTHZ0V2ZJcnpEWC9lN1V6dUo2b0hKc2wwcnExdVhqa3hwRW5kSGJ6Z2JxeTRET2lGeEhrVmNqQ25CMGx1dlBNUWJkRTloYjhyZEhLTHBmUFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2MTMwCWZpbGU6SldTIEFsLUdhZmZhcl8xLjEuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMS4xCjE2VG52WklZcmhSblZCWGxVdHRlRGpmMGxxeHgrRGk2cWs0RVRqemtmRzBsWVcyemVSUU9uVGtQWUpGVmVOQ2E4TDVpUUNNd05iak45dmN5bFdiZkRnPT0K",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-desktop/JWS.Al-Gaffar_1.1.1_amd64.AppImage"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnlxbmF3bFltMjV6a0t3L3Y0WlhTcmZOKzdseE5ob09HaWZucEZITXZKaWxKcnhzVGoxSlFSUmdxQ1BPNitONXRXV3NlMGJwNHJNTytGbUZQN1FzTEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQxMTM5CWZpbGU6SldTIEFsLUdhZmZhcl8xLjAuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC41CkkrNTRtTlk1bU1oam5ja3hRNm51TUQ5YXBFUlNlbituL2RyZ1Q0NEplcy9EQW9kQnY4ZTVoUy9KT0pzb2F1aDN3b29DU2djaWdHZXNlTkJnajltMENBPT0K",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/desktop-v1.0.5/JWS.Al-Gaffar_1.0.5_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjJTNzJOTHZ0V2ZJcnpEWC9lN1V6dUo2b0hKc2wwcnExdVhqa3hwRW5kSGJ6Z2JxeTRET2lGeEhrVmNqQ25CMGx1dlBNUWJkRTloYjhyZEhLTHBmUFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2MTMwCWZpbGU6SldTIEFsLUdhZmZhcl8xLjEuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMS4xCjE2VG52WklZcmhSblZCWGxVdHRlRGpmMGxxeHgrRGk2cWs0RVRqemtmRzBsWVcyemVSUU9uVGtQWUpGVmVOQ2E4TDVpUUNNd05iak45dmN5bFdiZkRnPT0K",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-desktop/JWS.Al-Gaffar_1.1.1_amd64.AppImage"
     }
   }
 }
