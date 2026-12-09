@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.1-stb",
-  "changelog": "Perubahan di menu remote",
-  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-stb/alGaffar-tv-jws.apk",
-  "sha256": "ab273cd3be8a63df7b67aa27236fc3cd9a910750863c1f6b13e0168b167e78a5",
+  "versionCode": 1,
+  "versionName": "0.0.1-stb",
+  "changelog": "Perubahan di tampilan angka countdown iqomah",
+  "apkUrl": "https://github.com/algaffartv-ops/releases/releases/download/v0.0.1-stb/alGaffar-tv-jws.apk",
+  "sha256": "2ff41b4e825bfdef6d384d7ee9b9fee8bef741ae6b9271401721af0e4a2630b7",
   "minAndroidSdk": 26
 }
