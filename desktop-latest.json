@@ -4,8 +4,8 @@
   "pub_date": "2026-12-09T09:42:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNnk0Z3I1bDViRVNualVGUFZtOG1zNnhnN2NBR1ROMjY1UTlIekRpM1dhaE02MmNtN3hEcjNESWI2ZnVyL21hY2ZFUUVBY1U5TXBHYXZrWWZPcjhCUWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0MDE1CWZpbGU6SldTIEFsLUdhZmZhcl8xLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEKMTdydHlVNEp6L29mR2VhSngrSWxQMHdTSVFrU25RdHkwc2Q1VkF4bXNucmpQOWV4R0o3cWQ1OVVxaE9LcUtpa1YyUlBNNHdraTRBNFlvUksxMkhjQ3c9PQo=",
-      "url": "https://github.com/algaffartv-ops/releases/releases/download/v1.1.1-desktop/JWS.Al-Gaffar_1.1.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjZqNFV2NVNhWSs5V0t5L2gvcDlTZFdxd2JwRG44WUo1K3lBS2F6b1FrZ3I2QlVSbElxbE9uZzAyN0RjSTM1K0ZMYnlxaGJiTjJ2V0FqM01PY1dESHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5NDQwCWZpbGU6SldTIEFsLUdhZmZhcl8wLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjEKMzBkOGFZeVBqZXRMa1ZQSnpPblhLdXpkNXhoUmxjY1hvWGZGZzlwbHVTM2NWRmhUR0VhUHcranVOV1JaSHhPRzlwbXUyK2Z2NERQNzNmSEZBaEFhREE9PQo=",
+      "url": "https://github.com/algaffartv-ops/releases/releases/download/v0.0.1-desktop/JWS.Al-Gaffar_0.0.1_x64-setup.exe"
     },
     "linux-x86_64-deb": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbTAwdzh6SjNYNjJlZjZiMHdsOVVNYlNrRkJZajJiTm5ZM2o4M3IwL091Q3lvUEJxQ2xKdndOVVhsblBMSEZlZFF2YkRreUZpWmYxUjFjaHk0QWIwV0JuMW9DUWdCK3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc5NzM5CWZpbGU6SldTIEFsLUdhZmZhcl8wLjAuMV9hbWQ2NC5kZWIJdmVyc2lvbjowLjAuMQpCZWdKOFNRUHhhSFc0OEN0WWoyN0pZYTdhVDVWakhwK3hHL2pyQWVIYkVuQzdYb1ZBV205Y3p6QnRvUmZZeTFQVTUxLzNJbHNNWHo0TDZFM2xvOENBUT09Cg==",
